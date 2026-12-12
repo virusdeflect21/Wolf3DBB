@@ -1,0 +1,11 @@
+build/
+data/
+*.wl1
+*.wl6
+*.vga
+*.obj
+*.jar
+*.jad
+*.cod
+*.class
+__pycache__/
